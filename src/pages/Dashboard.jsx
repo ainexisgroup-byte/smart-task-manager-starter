@@ -46,13 +46,13 @@ const Dashboard = () => {
   );
 
   return (
-    <div className="dashboard">
+    <div className="flex min-h-screen flex-col bg-[#070b17] text-white lg:flex-row">
       <Sidebar />
 
-      <main className="main-content">
+      <main className="flex-1 p-5 sm:p-8">
         <Topbar search={search} setSearch={setSearch} />
 
-        <div className="stats-grid">
+        <div className="mb-8 grid grid-cols-1 gap-5 md:grid-cols-3">
           <StatsCard title="Total Tasks" value={tasks.length} />
           <StatsCard
             title="Completed"

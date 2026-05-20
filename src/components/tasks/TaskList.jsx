@@ -2,7 +2,7 @@ import TaskItem from './TaskItem'
 
 const TaskList = ({ tasks, deleteTask, toggleComplete }) => {
   return (
-    <div className="task-list">
+    <div className="flex flex-col gap-4">
       {tasks.map((task) => (
         <TaskItem
           key={task.id}
